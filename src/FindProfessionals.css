@@ -1,0 +1,232 @@
+
+.find-professionals-page {
+  min-height: 100vh;
+  background: #f8fafc;
+  color: #1e293b;
+  font-family: Arial, sans-serif;
+}
+
+.find-professionals-header {
+  background: white;
+  padding: 35px 6%;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.find-professionals-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 6%;
+}
+
+.find-professionals-header .find-professionals-container {
+  padding: 0;
+}
+
+.back-home-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #475569;
+  text-decoration: none;
+}
+
+.find-professionals-header h1 {
+  font-size: 34px;
+  margin: 22px 0 8px;
+}
+
+.find-professionals-header p {
+  color: #64748b;
+}
+
+.find-professionals-search {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  background: white;
+  padding: 22px;
+  border-radius: 14px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.04);
+  margin-bottom: 30px;
+}
+
+.search-input-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+  padding: 0 14px;
+  color: #64748b;
+}
+
+.search-input-wrapper input {
+  width: 100%;
+  padding: 14px 0;
+  border: none;
+  outline: none;
+  font-size: 15px;
+  background: transparent;
+}
+
+.results-count {
+  color: #64748b;
+  margin-bottom: 20px;
+}
+
+.find-professionals-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.professional-card-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+  height: 100%;
+}
+
+.professional-card {
+  height: 100%;
+  background: white;
+  padding: 25px;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+}
+
+.professional-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+}
+
+/* Professional photo and name */
+
+.professional-card-profile {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 18px;
+}
+
+.professional-card-photo {
+  width: 75px;
+  height: 75px;
+  min-width: 75px;
+  border-radius: 50%;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #eff6ff;
+  color: #2563eb;
+  border: 2px solid #bfdbfe;
+}
+
+.professional-card-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.professional-card-heading {
+  min-width: 0;
+}
+
+.professional-card-heading h2 {
+  font-size: 19px;
+  margin: 0 0 7px;
+  color: #1e293b;
+  overflow-wrap: anywhere;
+}
+
+.professional-card .professional-title {
+  color: #2563eb;
+  font-weight: 600;
+  font-size: 15px;
+  margin: 0;
+}
+
+.professional-category {
+  display: inline-block;
+  background: #eff6ff;
+  color: #1d4ed8 !important;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px !important;
+  font-weight: 600;
+}
+
+/* Card information */
+
+.professional-card p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-top: 12px;
+}
+
+.professional-location {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.professional-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 15px;
+}
+
+.professional-skills span {
+  background: #eff6ff;
+  color: #1d4ed8;
+  padding: 7px 11px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.professional-card .professional-about {
+  margin-top: 18px;
+}
+
+.professional-card .professional-price {
+  color: #0f172a;
+  font-size: 17px;
+  font-weight: 700;
+  margin-top: 18px;
+}
+
+.no-professionals,
+.results-message {
+  text-align: center;
+  padding: 50px 20px;
+  color: #64748b;
+  background: white;
+  border-radius: 12px;
+}
+
+@media (max-width: 900px) {
+  .find-professionals-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .find-professionals-grid,
+  .find-professionals-search {
+    grid-template-columns: 1fr;
+  }
+
+  .find-professionals-header h1 {
+    font-size: 27px;
+  }
+
+  .professional-card {
+    padding: 20px;
+  }
+}
